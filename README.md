@@ -7,6 +7,7 @@ Building products people actually use — mobile apps, AI tools, and open source
 ## 🎙️ VocalLab AI
 
 [![Website](https://img.shields.io/badge/vocallab.ai-visit-6C47FF)](https://vocallab.ai)
+[![Google Play](https://img.shields.io/badge/Google%20Play-download-01875F?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.vocallab)
 
 **30k+ users**
 
