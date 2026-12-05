@@ -9,7 +9,7 @@ Building products people actually use — mobile apps, AI tools, and open source
 [![Website](https://img.shields.io/badge/vocallab.ai-visit-6C47FF)](https://vocallab.ai)
 [![Google Play](https://img.shields.io/badge/Google%20Play-download-01875F?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.vocallab)
 
-**30k+ users**
+**35k+ users**
 
 [VocalLab AI](https://vocallab.ai) — AI voice platform for text-to-speech, voice cloning, dubbing, and audiobook production.
 
