@@ -7,11 +7,19 @@ Building products people actually use — mobile apps, AI tools, and open source
 ## 🎙️ VocalLab AI
 
 [![Website](https://img.shields.io/badge/vocallab.ai-visit-6C47FF)](https://vocallab.ai)
+[![App Store](https://img.shields.io/badge/App%20Store-download-0D96F6?logo=apple&logoColor=white)](https://apps.apple.com/app/id6838362035)
 [![Google Play](https://img.shields.io/badge/Google%20Play-download-01875F?logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.vocallab)
+[![MCP Server](https://img.shields.io/badge/MCP-server-111111)](https://vocallab.ai/developers/mcp)
 
-**35k+ users**
+**36k+ users · Web, iOS & Android · 400+ voices · 200+ languages**
 
-[VocalLab AI](https://vocallab.ai) — AI voice platform for text-to-speech, voice cloning, dubbing, and audiobook production.
+[VocalLab AI](https://vocallab.ai) — an AI voice studio for creators, educators and teams.
+
+- 🗣️ **Text to speech** with expressive, steerable voices
+- 🧬 **Voice cloning** from 15–30 seconds of audio, plus **voice design** from a text description
+- 🎬 **Video dubbing** with timed, translated voiceovers
+- 📚 **Audiobooks & podcasts**: turn a book or a topic into a multi-voice production
+- 🔌 **API & MCP server**, so Claude, Cursor or ChatGPT can generate speech directly
 
 ---
 
